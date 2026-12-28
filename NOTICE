@@ -1,0 +1,35 @@
+SeqFM
+Copyright 2026 INIT Grupa d.o.o.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The SeqFM-25M weights were trained on synthetic series and on real time series from the sources listed in
+docs/DATA.md and docs/data_licences.csv, each under its own licence. The weights do not contain or redistribute
+those datasets. Credits requested by the sources' licences:
+
+- GIFT-Eval pretraining corpus, Salesforce (Salesforce/GiftEvalPretrain, Apache-2.0), and the datasets it collects
+  (listed in docs/data_licences.csv).
+- Simons-Pretrain, Abel AI Lab (abel-lab/Simons-Pretrain, OpenMDW-1.1), and the datasets it collects (listed in
+  docs/data_licences.csv).
+- Building Data Genome Project 2, BUDS Lab and contributors (CC BY-SA 4.0).
+- Source: WDC-SILSO, Royal Observatory of Belgium, Brussels (sunspot numbers).
+- FreshRetailNet-50K and FreshRetailNet-LT, Dingdong Inc. (CC BY 4.0).
+- Statistics Canada (Statistics Canada Open Licence); Eurostat (CC BY 4.0); Croatian Bureau of Statistics (DZS);
+  Comex Stat, Brazil; InfoDengue.
+- Contains information from M250141, business expectations by industry accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0.
+- Contains public sector information licensed under the Open Government Licence v3.0 (Department for Transport, VEH0160); aggregated by SeqFM.
+- Source: Cabinet Office, Government of Japan, Machinery Orders (historical tables, October 2026 release); edited by SeqFM.
+- Contains information from M355381, industrial production by industry cluster accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0.
+- Contains information from M602121, monthly retail sales at current prices accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0.
+- Contains public sector information from Public Health Scotland, licensed under the Open Government Licence v3.0.
+- Contains public sector information licensed under the Open Government Licence v3.0 (NHS England).
+- Source: Statbel (Directorate-general Statistics - Statistics Belgium), CC BY 4.0.
+- Source: CBS, StatLine table 37230ned (CC BY 4.0); adapted.
+- Contains information from Weekly Infectious Disease Bulletin Cases accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0.
+- Load: Stadt Zürich Open Data, ewz (CC0). Temperature: Meteostat and its providers (NOAA, DWD and others), CC BY 4.0; repeated over each hour's quarters.
+- Source: Korea Power Exchange (KPX), mainland SMP and day-ahead planned demand; adapted.
+- Nantes Métropole, nombre de convives par jour et par cantine; Ministère de l'Éducation nationale, calendrier scolaire (Licence Ouverte 2.0); adapted.
+- Freeway Bureau, MOTC, and Directorate-General of Personnel Administration, Executive Yuan, under the Open Government Data License, version 1.0; adapted.
+- Iowa Liquor Sales, State of Iowa (data.iowa.gov), CC BY 4.0; aggregated by SeqFM.
+- Pedestrian Footfall, Dublin City Council and the National Transport Authority, CC BY 4.0 (data.smartdublin.ie); adapted.
+- Powered by TfL Open Data.

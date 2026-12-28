@@ -1,0 +1,122 @@
+group,dataset,licence,licence source / credit,note,url
+BEIJING_SUBWAY_30MIN,Beijing subway passenger flow (LibCity),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+LOS_LOOP,Los Angeles loop-detector speeds (T-GCN),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+PEMS_BAY,"PEMS-BAY, Caltrans PeMS",public domain (Caltrans PeMS),Simons-Pretrain notice,,
+Q-TRAFFIC,"Q-Traffic, Baidu Map (Liao et al., KDD 2018)",terms unclear (listed as 'Other'),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",unclear,
+SHMETRO,Shanghai metro passenger flow (LibCity),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+alibaba_cluster_trace_2018,Alibaba cluster trace 2018,not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+azure_vm_traces_2017,Azure Public Dataset V1 (2017 VM traces),CC BY 4.0,Simons-Pretrain notice,,
+bdg-2_bear,"Building Data Genome 2, site Bear",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+bdg-2_fox,"Building Data Genome 2, site Fox",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+bdg-2_panther,"Building Data Genome 2, site Panther",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+bdg-2_rat,"Building Data Genome 2, site Rat",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+beijing_air_quality,Beijing Multi-Site Air Quality (UCI),CC BY 4.0 (UCI Machine Learning Repository),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+borealis,6-second household load (Borealis),CC0 1.0,Simons-Pretrain notice,,
+borg_cluster_data_2011,Google cluster-usage traces 2011 (Borg),CC BY 4.0,Simons-Pretrain notice,,
+buildings_900k,"Buildings-900K (NREL EULP, BuildingsBench)",CC BY 4.0 (OEDI),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+bull,"Building Data Genome 2, site Bull (via ProEnFo)",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+cdc_fluview_who_nrevss,CDC FluView WHO/NREVSS,US Government work (public domain),Simons-Pretrain notice,,
+china_air_quality,"Urban Air (Microsoft Research, Zheng et al. 2015)",terms unclear,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",unclear,
+cmip6,CMIP6 via ClimateLearn,not verified (most CMIP6 data CC BY 4.0),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+cockatoo,"Building Data Genome 2, site Cockatoo (via ProEnFo)",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+col_e01_sg_business_expectations,"Economic Development Board, Singapore",Singapore Open Data Licence v1.0,"collected for SeqFM; credit: Contains information from M250141, business expectations by industry accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0",,
+col_e03_dft_first_registrations,Department for Transport (table VEH0160_GB),Open Government Licence v3.0,"collected for SeqFM; credit: Contains public sector information licensed under the Open Government Licence v3.0 (Department for Transport, VEH0160); aggregated by SeqFM",,
+col_e04_jp_machinery_orders,"Cabinet Office, Government of Japan (ESRI)","Public Data License 1.0 (Japan), compatible with CC BY 4.0","collected for SeqFM; credit: Source: Cabinet Office, Government of Japan, Machinery Orders (historical tables, October 2026 release); edited by SeqFM",,
+col_e05_sg_industrial_production,"Economic Development Board, Singapore",Singapore Open Data Licence v1.0,"collected for SeqFM; credit: Contains information from M355381, industrial production by industry cluster accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0",,
+col_e12_sg_retail_sales,Singapore Department of Statistics,Singapore Open Data Licence v1.0,"collected for SeqFM; credit: Contains information from M602121, monthly retail sales at current prices accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0",,
+col_h01_phs_ed_attendances,Public Health Scotland,UK Open Government Licence v3.0,"collected for SeqFM; credit: Contains public sector information from Public Health Scotland, licensed under the Open Government Licence v3.0",,
+col_h02_phs_out_of_hours,Public Health Scotland,UK Open Government Licence v3.0,"collected for SeqFM; credit: Contains public sector information from Public Health Scotland, licensed under the Open Government Licence v3.0",,
+col_h03_nhs_ae,"NHS England, A&E Attendances and Emergency Admissions",Open Government Licence v3.0,collected for SeqFM; credit: Contains public sector information licensed under the Open Government Licence v3.0 (NHS England),,
+col_h04_nhs_ambulance,"NHS England, Ambulance Quality Indicators (AmbSYS)",Open Government Licence v3.0,collected for SeqFM; credit: Contains public sector information licensed under the Open Government Licence v3.0 (NHS England),,
+col_h05_statbel_deaths,Statbel (Directorate-general Statistics - Statistics Belgium),CC BY 4.0,"collected for SeqFM; credit: Source: Statbel (Directorate-general Statistics - Statistics Belgium), CC BY 4.0",,
+col_h07_cbs_births_deaths,"Statistics Netherlands (CBS), table 37230ned",CC BY 4.0,"collected for SeqFM; credit: Source: CBS, StatLine table 37230ned (CC BY 4.0); adapted",,
+col_h09_sg_weekly_infectious,"Ministry of Health, Singapore",Singapore Open Data Licence v1.0,"collected for SeqFM; credit: Contains information from Weekly Infectious Disease Bulletin Cases accessed from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0",,
+col_l04_ewz_zurich_load,Elektrizitätswerk der Stadt Zürich (ewz); Meteostat (temperature),CC0 1.0 (load); CC BY 4.0 (Meteostat temperature),"collected for SeqFM; credit: Load: Stadt Zürich Open Data, ewz (CC0). Temperature: Meteostat and its providers (NOAA, DWD and others), CC BY 4.0; repeated over each hour's quarters",,
+col_p04_kpx_smp,Korea Power Exchange (KPX),"Korea public data, free and unrestricted use (data.go.kr 15150708, 15150382)","collected for SeqFM; credit: Source: Korea Power Exchange (KPX), mainland SMP and day-ahead planned demand; adapted",,
+col_r01_nantes_canteens,Nantes Métropole; Ministère de l'Éducation nationale (school calendar),Licence Ouverte / Open Licence 2.0 (Etalab),"collected for SeqFM; credit: Nantes Métropole, nombre de convives par jour et par cantine; Ministère de l'Éducation nationale, calendrier scolaire (Licence Ouverte 2.0); adapted",,
+col_r03_tw_service_areas,"Freeway Bureau, MOTC; Directorate-General of Personnel Administration (office calendar)","Open Government Data License, version 1.0 (Taiwan)","collected for SeqFM; credit: Freeway Bureau, MOTC, and Directorate-General of Personnel Administration, Executive Yuan, under the Open Government Data License, version 1.0; adapted",,
+col_r04_iowa_liquor,"Iowa Department of Revenue, Alcoholic Beverages Division (data.iowa.gov)",CC BY 4.0,"collected for SeqFM; credit: Iowa Liquor Sales, State of Iowa (data.iowa.gov), CC BY 4.0; aggregated by SeqFM",,
+col_r07_dublin_footfall,Dublin City Council; National Transport Authority,CC BY 4.0,"collected for SeqFM; credit: Pedestrian Footfall, Dublin City Council and the National Transport Authority, CC BY 4.0 (data.smartdublin.ie); adapted",,
+col_t06_tfl_station_taps,Transport for London,TfL Transport Data Service terms (Open Government Licence v2.0 with TfL amendments),collected for SeqFM; credit: Powered by TfL Open Data,,
+private_1,"a small private dataset of the publisher (daily totals, not distributed)","private, not distributed",the publisher,private,
+comex,"Comex Stat, Brazil's foreign trade",Brazilian federal open data (no licence text on the download page),collected for SeqFM (licence recorded at download),,
+covid19_energy,COVID-19 load (ProEnFo),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+covid_mobility,Google COVID-19 Community Mobility Reports,"not verified (Google's terms, attribution)","GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+dzs,Croatian Bureau of Statistics (DZS) tables,Croatian Open Licence: free use with attribution,collected for SeqFM (licence recorded at download),,
+elecdemand,"Victoria electricity demand 2014 (fpp2, Monash)",CC BY 4.0 (Monash copy); AEMO data with attribution,Simons-Pretrain notice,,
+elf,ELF load (ProEnFo),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+era5,"ERA5 reanalysis (ECMWF/C3S), WeatherBench",CC BY 4.0 (Copernicus),Simons-Pretrain notice,,
+eurostat_bcs,Eurostat business and consumer surveys,"Eurostat re-use policy, CC BY 4.0",collected for SeqFM (licence recorded at download),,
+eurostat_sts,Eurostat short-term business statistics,"Eurostat re-use policy, CC BY 4.0",collected for SeqFM (licence recorded at download),,
+extended_web_traffic_with_missing,Wikipedia page views (extended web traffic),CC0 (Wikimedia page views),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+freshretail_50k,FreshRetailNet-50K (Dingdong Inc.),CC BY 4.0,collected for SeqFM (licence recorded at download),,
+freshretail_lt,FreshRetailNet-LT (Dingdong Inc.),CC BY 4.0,collected for SeqFM (licence recorded at download),,
+godaddy,GoDaddy microbusiness density (Kaggle competition),terms unclear (competition data),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",unclear,
+hog,"Building Data Genome 2, site Hog (via ProEnFo)",CC BY-SA 4.0,the dataset's LICENSE (buds-lab/building-data-genome-project-2),share-alike,
+ideal,IDEAL household energy,CC BY 4.0,Simons-Pretrain notice,,
+infodengue,InfoDengue surveillance,"public surveillance data, no licence stated",collected for SeqFM (licence recorded at download),,
+kaggle_web_traffic_weekly,"Kaggle web traffic, weekly (Monash; Wikipedia page views)",CC BY 4.0 (Monash copy); CC0 (Wikimedia),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+largest,"LargeST, California traffic (Liu et al. 2023)","CC BY-NC 4.0 (as listed; raw data Caltrans PeMS, public domain)",dataset listing,non-commercial,
+lcl,Low Carbon London smart meters,CC BY 4.0,Simons-Pretrain notice,,
+london_smart_meters_with_missing,London smart meters (UK Power Networks),CC BY 4.0,Simons-Pretrain notice,,
+m1_monthly,"M1 competition, monthly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+monash_m3_monthly,"M3 competition, monthly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+monash_m3_other,"M3 competition, other (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+monash_m3_quarterly,"M3 competition, quarterly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+monash_m3_yearly,"M3 competition, yearly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+oikolab_weather,Oikolab weather (Monash),CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+pdb,PDB load (ProEnFo),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+project_tycho,Project Tycho,CC BY 4.0,Simons-Pretrain notice,,
+residential_load_power,"Residential power (SwitchDin, Monash)",CC BY 4.0,Simons-Pretrain notice,,
+residential_pv_power,"Residential PV power (SwitchDin, Monash)",CC BY 4.0,Simons-Pretrain notice,,
+rideshare_with_missing,Rideshare (Monash),CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+sceaux,"Household electric power, Sceaux (UCI)",CC BY 4.0 (UCI Machine Learning Repository),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+simons_ajile,AJILE12: long-term naturalistic human intracranial (ECoG) recordings and pose (DANDI 000055),CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://dandiarchive.org/dandiset/000055
+simons_arpa-e-perform,"ARPA-E PERFORM datasets (NREL time-coincident load, wind, solar; actuals)",CC-BY-4.0 (OEDI),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://data.openei.org/submissions/5772
+simons_batch-distillation,Batch Distillation Data for Developing Machine Learning Anomaly Detection Methods (lab-scale plant),CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://doi.org/10.5281/zenodo.17395544
+simons_bidmc32hr,BIDMC32HR (TSER archive; from PhysioNet BIDMC PPG and Respiration Dataset),ODC-By-1.0 (PhysioNet),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://physionet.org/content/bidmc/1.0.0/
+simons_camels-de,CAMELS-DE: hydrometeorological time series and attributes for 1582 catchments in Germany,CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://doi.org/10.5281/zenodo.13837553
+simons_cesnet,"CESNET-TimeSeries24 (institution-level aggregates, 10-minute and 1-day)",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://zenodo.org/records/13382427
+simons_eia930,"EIA Form 930 Hourly Electric Grid Monitor (balancing-authority demand, net generation, interchange, generation by fuel)",Public domain (U.S. government work),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://www.eia.gov/electricity/gridmonitor/
+simons_eigenworms,"EigenWorms (UEA multivariate classification archive), via UTSD (thuml)",CC-BY-4.0 (Open Worm Movement Database),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://www.timeseriesclassification.com/description.php?Dataset=EigenWorms
+simons_factorynet-aursad,AURSAD: Universal Robot Screwdriving Anomaly Detection Dataset (via FactoryNet),CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://zenodo.org/records/4487073
+simons_factorynet-cnc,"CNC Mill Tool Wear (University of Michigan SMART lab), via Kaggle",CC0-1.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://www.kaggle.com/datasets/shasun/tool-wear-detection-in-cnc-mill
+simons_gpm-mergir,"NCEP/CPC L3 Half Hourly 4km Global (60S-60N) Merged IR V1 (GPM_MERGIR), NASA GES DISC",NASA EOSDIS open data (no restrictions),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://disc.gsfc.nasa.gov/datasets/GPM_MERGIR_1/summary
+simons_m100-ipmi,"M100 ExaData (CINECA Marconi100 telemetry), IPMI plugin data",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://zenodo.org/records/7588815
+simons_metro-traffic,"Metro Interstate Traffic Volume (MnDOT counts on I-94, UCI Machine Learning Repository)",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume
+simons_museval-austin-water,"City of Austin, Austin Water - Residential Water Consumption (monthly, 'Total Gallons'), via Synthefy MUSEval",Public domain (licence field on the City of Austin open data portal),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://data.austintexas.gov/Utilities-and-City-Services/Austin-Water-Residential-Water-Consumption/sxk7-7k6z
+simons_museval-beijing-embassy,"Beijing PM2.5 Data (US Embassy in Beijing, UCI Machine Learning Repository), via Synthefy MUSEval",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://archive.ics.uci.edu/dataset/381/beijing+pm2+5+data
+simons_museval-causalrivers,"CausalRivers (river discharge from German state agencies, 15-minute)",DL-DE-BY-2.0 (Datenlizenz Deutschland - Namensnennung 2.0),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://causalrivers.github.io/
+simons_museval-mn-interstate,"Metro Interstate Traffic Volume (UCI Machine Learning Repository), via Synthefy MUSEval",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume
+simons_museval-mta-ridership,"MTA Daily Ridership Data: 2020-2025 (NY State Open Data, vxuj-8kew)",OPEN-NY Terms of Use,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://data.ny.gov/Transportation/MTA-Daily-Ridership-Data-2020-2025/vxuj-8kew
+simons_museval-traffic-pems,"Caltrans PeMS traffic data, via Synthefy MUSEval",Public domain (Caltrans PeMS),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://pems.dot.ca.gov/
+simons_national-illness,"ILI / 'national_illness' (CDC ILINet weekly, Autoformer benchmark)",US Government work (CDC; public domain),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://gis.cdc.gov/grasp/fluview/fluportaldashboard.html
+simons_nhanes-pax80,"NHANES 2011-2014 Physical Activity Monitor, raw 80 Hz accelerometer data (PAX80_G / PAX80_H)",US Government work; NCHS data-use restrictions (see Attributions),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PAX80_G.htm
+simons_ntu-fi-humanid-csi-amplitude,"NTU-Fi HumanID (WiFi CSI human identification), SenseFi benchmark",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://data.mendeley.com/datasets/dzvgyxkx2f
+simons_nyc-taxi,"NYC TLC taxi trip records, aggregated (OpenCity NYC_TAXI from UrbanGPT; GluonTS taxi_30min and taxi_1h)",NYC Open Data terms (no use restrictions),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+simons_pems-districts,"PEMS03 / PEMS04 / PEMS07 / PEMS08 (Caltrans PeMS district traffic flow, ASTGCN/STSGCN versions)",Public domain (Caltrans PeMS),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://pems.dot.ca.gov/
+simons_traffic,"Traffic (San Francisco Bay Area freeway occupancy, 862 sensors, hourly; LSTNet, Monash 'traffic_hourly')",Public domain (Caltrans PeMS),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://zenodo.org/records/4656132
+simons_umass-sundance,"UMass Smart* SunDance dataset (hourly net-meter, solar and weather data, 100 sites, 2015)",CC-BY-4.0,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://traces.cs.umass.edu/docs/traces/smartstar/
+simons_urbangpt-chicago-taxi,"UrbanGPT CHI_taxi (Chicago taxi in/outflow by 77 community areas, 30-min)",City of Chicago data portal terms (see Attributions),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://huggingface.co/datasets/bjdwh/UrbanGPT_ori_stdata
+simons_urbangpt-nyc-crime,"UrbanGPT NYC_CRIME (NYPD complaint counts by grid cell, from NYC Open Data)",Apache-2.0 (UrbanGPT); NYC Open Data terms of use,"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://huggingface.co/datasets/bjdwh/UrbanGPT_ori_stdata
+simons_ushcn-daily,"U.S. Historical Climatology Network (USHCN) daily temperature, precipitation and snow",US Government work (NOAA/NCEI; public domain),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC00895
+simons_wiki-daily-100k,"Wikimedia daily pageviews of 100,000 Wikipedia pages (Chronos datasets wiki_daily_100k)",CC0-1.0 (Wikimedia pageview dumps),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://huggingface.co/datasets/autogluon/chronos_datasets
+simons_wikipedia,"Wikimedia pageview series, rebuilt from the Wikimedia pageview dumps",CC0-1.0 (Wikimedia pageview dumps),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://dumps.wikimedia.org/other/pageview_complete/readme.html
+simons_worms,"UCR/UEA archive Worms (C. elegans movement, eigenworm series)",CC-BY-4.0 (Open Worm Movement Database),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://www.timeseriesclassification.com/description.php?Dataset=Worms
+simons_zhou2016,Zhou2016 three-class motor imagery EEG dataset (MOABB Zhou2016),CC0-1.0 (original figshare),"Simons-Pretrain (Abel AI Lab) notice, revision 19da009",,https://doi.org/10.6084/m9.figshare.2061654
+smart,UMass Smart* homes,CC BY 4.0,Simons-Pretrain notice,,
+solar_power,"Solar power, 4-second (Monash; AEMO)",CC BY 4.0 (Monash copy); AEMO data with attribution,Simons-Pretrain notice,,
+spain,Spain load (ProEnFo),not verified,"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+statcan,Statistics Canada tables,Statistics Canada Open Licence,collected for SeqFM (licence recorded at download),,
+subseasonal,SubseasonalClimateUSA,CC BY 4.0,Simons-Pretrain notice,,
+subseasonal_precip,SubseasonalClimateUSA precipitation,CC BY 4.0,Simons-Pretrain notice,,
+sunspot_with_missing,"Daily sunspot number (SILSO, via Monash)",CC BY-NC 4.0 (SILSO; the Monash copy is labelled CC BY 4.0),SILSO,non-commercial,
+taxi_30min,"NYC taxi, 30 minutes (GluonTS; NYC TLC)",NYC Open Data terms,Simons-Pretrain notice,,
+tourism_monthly,"Tourism competition, monthly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+tourism_quarterly,"Tourism competition, quarterly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+tourism_yearly,"Tourism competition, yearly (Monash)",CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+vehicle_trips_with_missing,Vehicle trips (Monash),CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+weather,Australian weather (Monash),CC BY 4.0 (Monash copy),"GIFT-Eval pretraining corpus (Salesforce/GiftEvalPretrain, distributed under Apache-2.0)",,
+wiki-rolling_nips,Wikipedia page views (GluonTS wiki-rolling),CC0 (Wikimedia); Apache-2.0 (GluonTS),Simons-Pretrain notice,,
+wind_farms_with_missing,Australian wind farms (Monash; AEMO),CC BY 4.0 (Monash copy); AEMO data with attribution,Simons-Pretrain notice,,
+wind_power,"Wind power, 4-second (Monash; AEMO)",CC BY 4.0 (Monash copy); AEMO data with attribution,Simons-Pretrain notice,,

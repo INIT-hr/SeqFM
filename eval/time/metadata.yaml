@@ -1,0 +1,8 @@
+name: SeqFM-25M
+organization: INIT Grupa
+url: https://huggingface.co/init-grupa/SeqFM-25M
+tags:
+  agentic: false
+  ensemble: false
+  zero-shot: true
+  closed-api: false

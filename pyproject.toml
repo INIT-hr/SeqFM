@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seqfm"
+version = "1.0.0"
+description = "SeqFM: a time-series foundation model for probabilistic forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "INIT Grupa d.o.o."}]
+keywords = ["time series", "forecasting", "foundation model", "probabilistic forecasting"]
+classifiers = [
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.1",
+  "numpy>=1.24",
+  "safetensors>=0.4",
+  "huggingface_hub>=0.20",
+]
+
+[project.optional-dependencies]
+eval = ["gluonts>=0.15", "pandas>=2.0", "datasets>=2.17", "pyarrow", "scipy", "python-dotenv", "pyyaml"]
+test = ["pytest", "pandas>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/INIT-hr/SeqFM"
+Weights = "https://huggingface.co/init-grupa/SeqFM-25M"
+
+[tool.setuptools.packages.find]
+where = ["src"]
