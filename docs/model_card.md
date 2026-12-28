@@ -57,7 +57,7 @@ As of 2026-12-24, among the models published on each leaderboard:
 | Benchmark | Metric | SeqFM-25M | Rank |
 |---|---|---|---|
 | GIFT-Eval (97 configurations) | CRPS / MASE (vs Seasonal Naive) | 0.4622 / 0.6806 | 24 of 101 (by CRPS) |
-| fev-bench (100 tasks) | SQL skill / MASE skill | 0.4786 / 0.3622 | 30 of 68 (by SQL skill) |
+| fev-bench (100 tasks) | SQL skill / MASE skill | 0.4787 / 0.3623 | 30 of 68 (by SQL skill) |
 | TIME (98 tasks) | CRPS / MASE (vs Seasonal Naive) | 0.5478 / 0.6492 | 25 of 51 (by CRPS) |
 
 The code that produces them is in the repository's `eval/` folder.
