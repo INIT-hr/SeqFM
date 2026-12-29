@@ -19,9 +19,10 @@ class SeqFM25M(fev.ForecastingModel):
 
     model_name = "seqfm-25m"
     trained_on_datasets = []
+    REVISION = "97450d85443ea1fc162b645dacd134ce412fb9eb"    # the weights on the Hub, pinned (benchmarked 2026-12-28)
 
-    def __init__(self, model_path: str = "init-grupa/SeqFM-25M", revision: str | None = None, device: str = "auto",
-                 chunk: int = 4096):
+    def __init__(self, model_path: str = "init-grupa/SeqFM-25M", revision: str | None = REVISION,
+                 device: str = "auto", chunk: int = 4096):
         super().__init__()
         self.model_path, self.revision, self.device, self.chunk = model_path, revision, device, chunk
         self._pipe = None
